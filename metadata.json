@@ -1,0 +1,6 @@
+{
+  "name": "Azmi Construction",
+  "description": "Premium construction and civil engineering website for Azmi Construction, founded by Er. Q. Z. Azmi, featuring a luxurious engineering responsive layout and a fully functional secure admin, project, and service management system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
